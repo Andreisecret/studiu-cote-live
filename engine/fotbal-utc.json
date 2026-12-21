@@ -1,0 +1,30 @@
+{
+  "version": "fotbal-utc-1",
+  "books": [
+    "bet365",
+    "pinnacle",
+    "sbobet",
+    "singbet"
+  ],
+  "signals": {
+    "ecart": "Media probabilităților normalizate de la toate celelalte trei case depășește probabilitatea brută la intrare cu cel puțin 0,01.",
+    "impuls": "La fiecare dintre cel puțin două case, probabilitatea normalizată a crescut cu cel puțin 0,015 în ultimele 45 de minute.",
+    "recul": "La fiecare dintre cel puțin două case, probabilitatea normalizată a scăzut cu cel puțin 0,015 în ultimele 45 de minute."
+  },
+  "orders": "Primul semnal din ultimele 6 până la 2 ore dinaintea meciului. Observații din ultimele 30 min. Prima actualizare după întârzierea stabilită la casa aleasă. Acoperire la cea mai ieftină pereche dintr-o singură casă după 60 minute, apoi confirmare. Fără a doua ofertă păstrăm până la decontare.",
+  "from": 360,
+  "to": 120,
+  "fresh": 30,
+  "window": 10,
+  "delay": 1,
+  "longDelay": 5,
+  "hedge": 60,
+  "lookback": 45,
+  "movement": 0.015,
+  "edge": 0.01,
+  "payout": 10,
+  "splitUTC": "2024-03-30T00:00:00Z",
+  "fee": 0.02,
+  "stress": 0.04,
+  "bootstrap": 2000
+}

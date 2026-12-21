@@ -1,0 +1,10 @@
+{
+  "version": "R-live-validation-v1-nba",
+  "prior": "fr-live-1",
+  "protocolSHA256": "1b077e93a9b2ad6a1aa3eb903a47ddd374ad12a61ccc36fdc80f7d05b2195c6c",
+  "startUTC": "2026-11-08T00:00:00Z",
+  "stopUTC": "2026-11-24T00:00:00Z",
+  "scope": "Extindere distinctă, toate partidele eligibile NBA din cele 16 zile UTC anterioare validării. Cele 7 intrări din controlul original au fost toate NBA. Nu se modifică parametrii sau rezultatul principal al verificării în trei ligi.",
+  "principal": "R live · prima ocazie, păstrare până la decontare · 2% din miză, întârziere 5 secunde, plată brută 10",
+  "grade": "Rezultatele determinate pe baza câștigătorului confirmat de Fixture Download, inclusiv prelungiri. Dacă lipsește scorul se solicită decontare în limita creditelor gratuite."
+}

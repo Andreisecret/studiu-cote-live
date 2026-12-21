@@ -1,0 +1,11 @@
+{
+  "version": "R-live-validation-v1",
+  "prior": "fr-live-1",
+  "protocolSHA256": "1b077e93a9b2ad6a1aa3eb903a47ddd374ad12a61ccc36fdc80f7d05b2195c6c",
+  "startUTC": "2026-11-24T00:00:00Z",
+  "stopUTC": "2026-12-10T00:00:00Z",
+  "scope": "Toate partidele încheiate eligibile NBA, NHL și NFL din fereastra de 16 zile UTC. Fără suprapuneri cu studiul anterior. Extinderile se raportează separat.",
+  "principal": "R live · prima ocazie, păstrare până la decontare · 2% din miză, întârziere 5 secunde, plată brută 10",
+  "secondary": "Acoperire la 180 s. Scenariile de sensibilitate ale protocolului original. Analizele pe ligă sau sursă sunt descriptive.",
+  "grade": "Se caută decontare numai pentru evenimentele la care există măcar o intrare în scenariile analizate. Nu se impută rezultate sau venituri pozițiilor incerte."
+}

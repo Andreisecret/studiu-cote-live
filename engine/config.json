@@ -1,0 +1,17 @@
+{
+  "seasons": ["2526","2627"],
+  "archive": { "days": 7, "maxEvents": 3, "reserve": 5 },
+  "live": { "maxCredits": 490, "intervalSeconds": 40, "sports": [], "markets": [] },
+  "analysis": {
+    "marginMethod": "proportional",
+    "preFreshMs": 300000,
+    "liveFreshMs": 45000,
+    "delayMs": 5000,
+    "stressDelayMs": 30000,
+    "exitMs": 60000,
+    "fee": 0.02,
+    "stressSlippage": 0.03,
+    "holdout": 0.3,
+    "resamples": 500
+  }
+}

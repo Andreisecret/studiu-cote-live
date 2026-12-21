@@ -1,0 +1,20 @@
+{
+  "version": "reactie-1",
+  "lookback": 60,
+  "move": 0.03,
+  "agreement": 0.03,
+  "edge": 0.02,
+  "grid": 5,
+  "freshPre": 120,
+  "freshLive": 15,
+  "delay": 5,
+  "stressDelay": 30,
+  "exit": 60,
+  "windowPre": 60,
+  "windowLive": 10,
+  "nominal": 10,
+  "costExchange": 0.02,
+  "costFrance": 0,
+  "stressPenalty": 0.01,
+  "preWindow": 3600
+}

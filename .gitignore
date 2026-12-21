@@ -1,0 +1,33 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+api-keys/
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+
+# Working data and generated local reports
+date/
+rapoarte/
+demo/
+*.sqlite*
+*.db
+*.log
+*.gz
+*.har
+*.zip
+*.tmp
+tmp/
+node_modules/
+coverage/
+*.tsbuildinfo
+*.pid
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

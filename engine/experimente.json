@@ -1,0 +1,37 @@
+{
+  "version": "fr-live-1",
+  "controlFromUTC": "2026-12-15T00:00:00Z",
+  "untilUTC": "2026-12-18T00:00:00Z",
+  "books": [
+    "bwin.fr",
+    "pmu.fr",
+    "unibet.fr"
+  ],
+  "phases": [
+    "live",
+    "pre"
+  ],
+  "rules": {
+    "M": "Cumpără partea care s-a întărit cu cel puțin 3 pp la fiecare dintre cel puțin două case în 60 s.",
+    "R": "Cumpără partea care a pierdut cel puțin 5 pp în medie la minimum două case în 60 s.",
+    "L": "Cumpără la o casă când media de la celelalte două depășește probabilitatea brută a ofertei cu cel puțin 2 pp și cele două sunt la cel mult 4 pp una de alta.",
+    "D": "Cumpără partea care a pierdut în medie cel puțin 5 pp între t−300 și t−60, apoi a recuperat cel puțin 1 pp în ultimele 60 s la minimum două case în medie."
+  },
+  "selection": "Prima ocazie pe meci, regulă și fază. Ordine H apoi A. Cea mai bună cotă eligibilă la semnal. Verificarea intrării se face la aceeași casă. Acoperire la cea mai bună casă pentru selecția opusă observată după 180 s, reverificată la aceeași casă. În lipsă, se păstrează prima poziție până la decontare.",
+  "grid": 5,
+  "freshLive": 15,
+  "freshPre": 120,
+  "preWindow": 3600,
+  "windowPre": 60,
+  "windowLive": 10,
+  "delay": 5,
+  "stressDelay": 15,
+  "exit": 180,
+  "nominal": 10,
+  "cost": 0.02,
+  "stressCost": 0.04,
+  "stressPenalty": 0.01,
+  "analysis": "Testul principal privește acoperirile live la costul de bază. Cele 4 reguli au aceeași greutate. Rezultatele pre-meci, păstrarea până la decontare, efectele costului și replicarea strategiei inițiale sunt descriptive.",
+  "bootstrap": 5000,
+  "seed": 45610
+}

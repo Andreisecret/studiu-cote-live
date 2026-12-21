@@ -1,0 +1,25 @@
+{
+  "version": "unibet-1",
+  "intervalSeconds": 40,
+  "sessionCredits": 24,
+  "cycle": [
+    "upcoming",
+    "upcoming",
+    "basketball_nba",
+    "basketball_nba",
+    "americanfootball_nfl",
+    "americanfootball_nfl",
+    "soccer_epl",
+    "soccer_epl",
+    "soccer_france_ligue_one",
+    "soccer_france_ligue_one",
+    "icehockey_nhl",
+    "icehockey_nhl"
+  ],
+  "books": [
+    "unibet_fr",
+    "polymarket",
+    "kalshi"
+  ],
+  "directPoly": true
+}
