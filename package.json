@@ -1,5 +1,5 @@
 {
-  "name": "odds-latency-study",
+  "name": "studiu-cote-live",
   "version": "1.0.0",
   "description": "Unibet FR, Polymarket și Kalshi. Test retrospectiv al prețurilor 1X2 în fotbal live.",
   "type": "module",
@@ -9,12 +9,12 @@
     "node": ">=26.0.0"
   },
   "scripts": {
-    "test": "node --test engine/test/*.test.ts",
-    "verify": "node scripts/verify.ts",
-    "dashboard": "node scripts/dashboard.ts",
+    "test": "node --test motor/test/*.test.ts",
+    "verify": "node scripturi/verify.ts",
+    "dashboard": "node scripturi/dashboard.ts",
     "check": "npm test && npm run verify",
-    "study:replay": "node engine/src/niche500-page.ts",
-    "scan:report": "node engine/src/main.ts scan-report",
-    "scan:live": "node engine/src/main.ts scan-live 12"
+    "study:replay": "node motor/src/niche500-page.ts",
+    "scan:report": "node motor/src/main.ts scan-report",
+    "scan:live": "node motor/src/main.ts scan-live 12"
   }
 }

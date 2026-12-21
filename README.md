@@ -16,6 +16,6 @@ Am urmărit piețele 1X2 între 17 octombrie și 14 decembrie 2026. Pentru fieca
 
 Am simulat cumpărarea a 10 contracte pe poziție, păstrate până la finalul meciului. Am inclus comisioanele bursei și 0,01 USD pe contract pentru execuție. La 5 secunde, am exclus 154 din 787 de semnale fiindcă limita disponibilă era insuficientă sau necunoscută. Limitele istorice nu garantează execuția unui ordin real.
 
-[Studiu PDF](paper/studiu.pdf) · [Rezultate JSON](results/nisa-500.json) · [Reproducerea studiului](docs/REPRODUCERE.md)
+[Studiu PDF](articol/studiu.pdf) · [Rezultate JSON](rezultate/nisa-500.json) · [Reproducerea studiului](documentatie/REPRODUCERE.md)
 
-Pentru raportul interactiv, descarcă proiectul și deschide `results/index.html` în browser. Cu Node.js 26+ poți verifica rezultatele agregate prin `npm run verify`. Datele brute nu sunt incluse.
+Pentru raportul interactiv, descarcă proiectul și deschide `rezultate/index.html` în browser. Cu Node.js 26+ poți verifica rezultatele agregate prin `npm run verify`. Datele brute nu sunt incluse.

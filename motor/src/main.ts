@@ -140,7 +140,7 @@ async function run(db:Store){
     return
   }
   if(cmd==='niche-prepare'){
-    if(!papi)throw Error('Lipsește ODDSPAPI_KEY. Configurează variabila de mediu sau engine/.env.')
+    if(!papi)throw Error('Lipsește ODDSPAPI_KEY. Configurează variabila de mediu sau motor/.env.')
     const {prepareNiche}=await import('./niche-history.ts')
     if(!await safe('Pregătire',()=>prepareNiche(ctx,db,papi,root,config.archive.reserve)))process.exitCode=2
     return

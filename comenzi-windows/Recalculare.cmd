@@ -1,7 +1,7 @@
 @echo off
 setlocal
 chcp 65001 >nul
-pushd "%~dp0..\engine\"
+pushd "%~dp0..\motor\"
 echo Recalculez din arhive locale. Nu consum credite API.
 for %%F in (long-history football-timing more-depth order-tests) do (
     echo %%F
@@ -10,7 +10,7 @@ for %%F in (long-history football-timing more-depth order-tests) do (
 )
 node.exe "src\main.ts" experiment
 if errorlevel 1 goto failed
-if not defined COTE_FARA_PAUZA start "" "%~dp0..\engine\rapoarte\experimente.html"
+if not defined COTE_FARA_PAUZA start "" "%~dp0..\motor\rapoarte\experimente.html"
 popd
 if not defined COTE_FARA_PAUZA pause
 exit /b 0

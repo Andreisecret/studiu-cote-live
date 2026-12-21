@@ -1,7 +1,7 @@
 # Când o cotă pare prea mică
 
 **Un test pe 500 de meciuri de fotbal live** · 21 decembrie 2026  
-[Versiune PDF](studiu.pdf) · [Rezultate agregate](../results/nisa-500.json) · [Reproducere](../docs/REPRODUCERE.md)
+[Versiune PDF](studiu.pdf) · [Rezultate agregate](../rezultate/nisa-500.json) · [Reproducere](../documentatie/REPRODUCERE.md)
 
 ## Rezumat
 

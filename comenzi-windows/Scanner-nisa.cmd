@@ -1,8 +1,8 @@
 @echo off
 setlocal
 chcp 65001 >nul
-pushd "%~dp0..\engine\"
-node.exe "src\main.ts" scan-follow 16 --open
+pushd "%~dp0..\motor\"
+node.exe "src\main.ts" scan-niche 24 --open
 set "rc=%ERRORLEVEL%"
 if not "%rc%"=="0" echo Verifica mesajul de mai sus si instructiunile din README.md.
 popd

@@ -56,7 +56,7 @@ function stat(r:Stat,seconds:number,scenario='base'){
 }
 
 function verify(){
-  const doc=JSON.parse(readFileSync(new URL('../results/nisa-500.json',import.meta.url),'utf8'))
+  const doc=JSON.parse(readFileSync(new URL('../rezultate/nisa-500.json',import.meta.url),'utf8'))
   check(doc.target===500&&doc.planHash==='ae071540218954997a94e006ec647e3b0f976d9d1545b140baaa99a2c2c2652c','plan diferit')
   for(const [name,[total,live,both,signals,...entries]] of Object.entries(expected)){
     where=name
