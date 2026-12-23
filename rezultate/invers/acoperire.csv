@@ -1,0 +1,6 @@
+﻿intarziere_ms,semnale_reconfirmate,maker_ordine,maker_intrari,maker_ordine_interval_nu,maker_intrari_interval_nu,taker_intrari,taker_intrari_interval_nu
+500,73,30,1,8,0,0,0
+1000,85,29,1,11,0,2,1
+2000,90,29,0,11,0,1,0
+5000,63,11,0,10,0,1,0
+10000,37,12,0,10,0,0,0

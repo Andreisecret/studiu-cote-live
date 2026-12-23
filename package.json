@@ -1,7 +1,7 @@
 {
   "name": "studiu-cote-live",
   "version": "1.0.0",
-  "description": "Unibet FR, Polymarket și Kalshi. Test retrospectiv al prețurilor 1X2 în fotbal live.",
+  "description": "Cote live în 500 de partide de fotbal. Semnale Unibet FR și simulări pe Polymarket și Kalshi.",
   "type": "module",
   "private": true,
   "license": "UNLICENSED",
@@ -10,7 +10,7 @@
   },
   "scripts": {
     "test": "node --test motor/test/*.test.ts",
-    "verify": "node scripturi/verify.ts",
+    "verify": "node scripturi/verify.ts && node scripturi/verifica-direct.mjs && node scripturi/verifica-invers.mjs",
     "dashboard": "node scripturi/dashboard.ts",
     "check": "npm test && npm run verify",
     "study:replay": "node motor/src/niche500-page.ts",

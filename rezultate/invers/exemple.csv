@@ -1,0 +1,13 @@
+﻿metoda,varianta,filtru,intarziere_ms,prag_pp,tinta_pct,stop_pct,detinere_max_s,semnale,intrari,cost_usd,comisioane_usd,rezerva_usd,iesiri_tardive,decontari,net_usd,net_la_timp_usd,net_vanzari_la_timp_usd,intrari_selectie,intrari_verificare,net_selectie_usd,net_verificare_usd,net_fara_cel_mai_bun_meci_usd
+maker,base,initial,500,10,5,0,0,31,1,3.2,0,0,0,1,-3.2,-3.2,,1,0,-3.2,,0
+maker,wait120,initial_si_nu,10000,15,5,0,120,11,1,5.1,0,0,0,0,0.3,0.3,0.3,0,1,,0.3,0
+maker,wait120,initial_si_nu,10000,15,10,0,120,11,1,5.1,0,0,0,0,0.6,0.6,0.6,0,1,,0.6,0
+maker,quarter120,initial_si_nu,10000,15,10,0,120,6,0,0,0,0,0,0,,,,0,0,,,
+maker,both120,initial_si_nu,10000,15,10,0,120,11,2,9.9,0,0,1,1,-4.2,,,1,1,-4.8,0.6,-4.8
+maker,both120,initial_si_nu,10000,15,10,0,0,11,2,9.9,0,0,0,1,-4.2,-4.2,,1,1,-4.8,0.6,-4.8
+taker,base,initial_si_nu,1000,10,5,0,120,39,1,6.4178,0.22475,0.2,1,0,-3.52475,,,1,0,-3.52475,,0
+taker,base,initial_si_nu,1000,10,5,0,0,39,1,6.4178,0.1178,0.1,0,1,-6.4178,-6.4178,,1,0,-6.4178,,0
+taker,wait30,initial_si_nu,500,10,5,0,5,31,1,7.205,0.2172,0.2,0,0,-0.8172,-0.8172,-0.8172,1,0,-0.8172,,0
+taker,broadFast,initial_si_nu,10000,10,5,0,20,19,1,5.72375,0.2403,0.2,0,0,0.3597,0.3597,0.3597,0,1,,0.3597,0
+taker,broad,initial_si_nu,10000,10,5,0,20,19,1,5.72375,0.1943,0.2,1,0,2.4057,,,0,1,,2.4057,0
+taker,wait30fast,initial_si_nu,2000,10,10,5,0,45,2,12.92875,0.41305,0.4,0,0,1.48695,1.48695,1.48695,1,1,-0.91875,2.4057,-0.91875
